@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Copilot</title>
+</head>
+<style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #ffffff;
+            color: #030000;
+        }
+
+        header {
+            background: linear-gradient(135deg, #0a0099, #0300a8);
+            color: rgb(0, 0, 0);
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+        }
+
+        nav {
+            background-color: #111827;
+            padding: 15px 0;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: rgb(16, 0, 156);
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #00c6ff;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        section {
+            background: rgb(255, 255, 255);
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+        }
+
+        section h3 {
+            margin-bottom: 15px;
+            color: #1f2937;
+        }
+
+        section p {
+            line-height: 1.6;
+            text-align: justify;
+        }
+
+        img {
+            display: block;
+            margin: 20px auto;
+            width: 200px;
+        }
+
+        .listas {
+            display: flex;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+
+        .listas div {
+            flex: 1;
+            min-width: 250px;
+            background: rgb(255, 255, 255);
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(255, 254, 254, 0.945);
+        }
+
+        ol {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        footer {
+            background-color: #ffffff;
+            color: rgb(0, 3, 160);
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 768px) {
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            header h1 {
+                font-size: 1.8rem;
+            }
+
+            .listas {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Etiquta semántica para colocar el encabezado de la paginá -->
+      <header>
+        <h1>Copilot</h1>
+      </header>
+     <!-- Etiqueta para colocar una barra de navegacion-->
+       <nav>
+        <ul>
+          <li><a href="chatgpt.html">chatgpt</a></li>
+          <li><a href="gemini.html">gemini</a></li>
+          <li><a href="grok.html">grok</a></li>
+          <li><a href="copilot.html">copilot</a></li>
+        </ul>
+       </nav>
+       <!-- Etiquetas semánticas para mostrar el contenido del cuerpo de nuestra página web-->
+        <section>
+            <article>
+                <h3>Informacion</h3>
+                <p>Microsoft Copilot es un asistente virtual de inteligencia artificial desarrollado el 7 de febrero de 2023 por Microsoft que está disponible en Microsoft Edge tanto para Windows 10 como para Windows 11 así como para dispositivos móviles ya sea mediante la app directa o con su integración con Edge para móviles Android o iOS.
+                Utiliza un modelo de lenguaje de gran tamaño para generar texto, traducir idiomas, crear diferentes tipos de contenido creativo y responder a tus preguntas de forma informativa.También puede realizar algunas tareas en Windows 11, como escribir código, crear presentaciones y editar documentos.</p>
+            </article>
+        </section>
+        <!-- Etiquetas para mostrar imgenes -->
+         <img src="imagenes/copilot.png" alt="imgenes"width="20%">
+
+         <!-- Etiquetas para crear listas numeradas-->
+          <h3>Ventajas</h3>
+          <ol>
+            <li>Aumento de productividad</li>
+            <li>Integración profunda</li>
+            <li>Asistencia creativa y de análisi</li>
+            <li>Eficiencia en codificación</li>
+            <li>Acceso a contexto empresarial</li>
+          </ol>
+          <h3>Desventajas</h3>
+          <ol>
+            <li>Alucinaciones y erros</li>
+            <li>Dependencia y pérdida de pensamiento crítico</li>
+            <li>Costo de licencia</li>
+            <li>Limitacion contextuales</li>
+            <li>Curva de aprendizaje y prompts</li>
+          </ol> 
+</body>
+</html>

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grok</title>
+</head>
+<style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #ffffff;
+            color: #030000;
+        }
+
+        header {
+            background: linear-gradient(135deg, #0a0099, #0300a8);
+            color: rgb(0, 0, 0);
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+        }
+
+        nav {
+            background-color: #111827;
+            padding: 15px 0;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: rgb(16, 0, 156);
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #00c6ff;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        section {
+            background: rgb(255, 255, 255);
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+        }
+
+        section h3 {
+            margin-bottom: 15px;
+            color: #1f2937;
+        }
+
+        section p {
+            line-height: 1.6;
+            text-align: justify;
+        }
+
+        img {
+            display: block;
+            margin: 20px auto;
+            width: 200px;
+        }
+
+        .listas {
+            display: flex;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+
+        .listas div {
+            flex: 1;
+            min-width: 250px;
+            background: rgb(255, 255, 255);
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(255, 254, 254, 0.945);
+        }
+
+        ol {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        footer {
+            background-color: #ffffff;
+            color: rgb(0, 3, 160);
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 768px) {
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            header h1 {
+                font-size: 1.8rem;
+            }
+
+            .listas {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Etiquta semántica para colocar el encabezado de la paginá -->
+      <header>
+        <h1>Grok</h1>
+      </header>
+     <!-- Etiqueta para colocar una barra de navegacion-->
+       <nav>
+        <ul>
+          <li><a href="chatgpt.html">chatgpt</a></li>
+          <li><a href="gemini.html">gemini</a></li>
+          <li><a href="grok.html">grok</a></li>
+          <li><a href="copilot.html">copilot</a></li>
+        </ul>
+       </nav>
+
+       <!-- Etiquetas semánticas para mostrar el contenido el cuerpo de nustra pagina web-->
+        <section>
+          <article>
+            <h3>Informacion</h3>
+            <p>Grok es un chatbot de inteligencia artificial generativa desarrollado por xAI, basado en modelo extenso de lenguaje. Desarrollado como una iniciativa de Elon Musk como respuesta al surgimiento de ChatGPT. El chatbot fue promocionado como «con sentido del humor» (sarcasmo) y con acceso directo a X anteriormente conocido como Twitter. Musk cofundó la organización de investigación de Inteligencia Artificial OpenAI con Sam Altman en 2015. Musk dejó la junta directiva de la compañía en 2018. OpenAI lanzó ChatGPT en 2022 y GPT-4 en marzo de 2023. Ese mes, Musk fue uno de varios empresarios que firmaron una carta abierta del Future of Life Institute pidiendo una pausa de seis meses en el desarrollo de cualquier software de inteligencia artificial.</p>
+          </article>
+        </section>
+        <!-- Etiquetas para mostrar imagenes-->
+         <img src="imagenes/Grok.png" alt="imagenes"width="20%">
+
+         <!-- Etiquetas para crear listas numeradas-->
+          <h3>Ventajas</h3>
+          <ol>
+            <li>Información en tiempo real</li>
+            <li>Personalidad y humor</li>
+            <li>Menos censura</li>
+            <li>Alto rendimiento técnico</li>
+            <li>Capacidades multimodales</li>
+          </ol>
+          <h3>Desventajas</h3>
+          <ol>
+            <li>Acceso restringido y costo</li>
+            <li>Riesgo de desinformación</li>
+            <li>Controversias éticas</li>
+            <li>Menos refinamiento en funciones</li>
+            <li>Inconsistencia</li>
+          </ol>
+</body>
+</html>

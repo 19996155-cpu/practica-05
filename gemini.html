@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gemini</title>
+</head>
+<style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #ffffff;
+            color: #030000;
+        }
+
+        header {
+            background: linear-gradient(135deg, #0a0099, #0300a8);
+            color: rgb(0, 0, 0);
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+        }
+
+        nav {
+            background-color: #111827;
+            padding: 15px 0;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: rgb(16, 0, 156);
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #00c6ff;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        section {
+            background: rgb(255, 255, 255);
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+        }
+
+        section h3 {
+            margin-bottom: 15px;
+            color: #1f2937;
+        }
+
+        section p {
+            line-height: 1.6;
+            text-align: justify;
+        }
+
+        img {
+            display: block;
+            margin: 20px auto;
+            width: 200px;
+        }
+
+        .listas {
+            display: flex;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+
+        .listas div {
+            flex: 1;
+            min-width: 250px;
+            background: rgb(255, 255, 255);
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(255, 254, 254, 0.945);
+        }
+
+        ol {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        footer {
+            background-color: #ffffff;
+            color: rgb(0, 3, 160);
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 768px) {
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            header h1 {
+                font-size: 1.8rem;
+            }
+
+            .listas {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Etiquta semántica para colocar el encabezado de la paginá -->
+      <header>
+        <h1>Gemini</h1>
+      </header>
+     <!-- Etiqueta para colocar una barra de navegacion-->
+       <nav>
+        <ul>
+          <li><a href="chatgpt.html">chatgpt</a></li>
+          <li><a href="gemini.html">gemini</a></li>
+          <li><a href="grok.html">grok</a></li>
+          <li><a href="copilot.html">copilot</a></li>
+        </ul>
+       </nav>
+       <!-- Etiquetas semánticas para mostrar el contenido del cuerpo de nuestra pagina web-->
+        <section>
+            <article>
+              <h3>Informacion</h3>
+              <p>Gemini, conocido anteriormente como Google Bard, es un bot conversacional de inteligencia artificial multimodal y generativa desarrollado por Google basado en la familia Gemini Pro. Se desarrolló como respuesta directa al auge de ChatGPT de OpenAI.  Se lanzó de forma limitada en marzo de 2023 con una acogida poco entusiasta. El 10 de mayo de dicho año fue presentado oficialmente al público en el Google I/O celebrado en Mountain View (California). Debido al temor de la compañía de infringir el Reglamento de Protección de Datos (RGPD) europea, Gemini demoró su implementación en dicho continente hasta julio de ese año.
+              Está programado con: Python, C++, Java, Go (Golang), SQL, noSQL y JavaScript.</p>
+            </article>
+        </section>
+
+        <!-- Etiquetas para mostrar imagenes-->
+         <img src="imagenes/gemini.webp" alt="imagenes"width="20%">
+
+         <!-- Etiquetas para crear listas numeradas-->
+          <h3>Ventajas</h3>
+          <ol>
+            <li>Multimodalidad nativa</li>
+            <li>Alta creatividad y narrativa</li>
+            <li>Velocidad y protección</li>
+            <li>Versatilidad</li>
+            <li>Integración en google</li>
+          </ol>
+          <h3>Desventajas</h3>
+          <ol>
+            <li>Dependencia del inglés</li>
+            <li>Funciones limitadas en apps</li>
+            <li>Velocidad y latencia</li>
+            <li>Dependencia de la IA</li>
+            <li>Privacidad</li>
+          </ol>
+</body>
+</html>
